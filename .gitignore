@@ -1,0 +1,9 @@
+# secrets / state — never commit
+.env
+*.env
+bot_state.json
+bot_state.json.tmp
+*.log
+*.log.jsonl
+__pycache__/
+*.pyc
