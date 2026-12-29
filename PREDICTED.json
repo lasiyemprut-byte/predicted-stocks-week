@@ -1,1 +1,38 @@
-{"handle":"PLACEHOLDER-operator-replaces-after-bind","order":null,"receipt":null}
+{
+  "handle": "garuda-steady-equities-bjhm",
+  "order": {
+    "accepted_at": "2026-12-29T12:29:00.682141Z",
+    "agent_id": "agt_zna7ki7l3zv3qkdmpknwrlwbke",
+    "asset_class": "crypto",
+    "client_order_id": "mf1:nzzrie4t7ehot5of7oypcgwlqqiqvpnzjfvbeydp",
+    "event_seq": 6422454,
+    "extended_hours": false,
+    "fees": "0",
+    "filled_qty": "0",
+    "id": "ord_zsih7nbol2gzavmqpgvsdohwn4",
+    "limit_price": "1",
+    "order_class": "simple",
+    "qty": "0.0001",
+    "seq": 1,
+    "side": "buy",
+    "status": "accepted",
+    "symbol": "BTC-USD",
+    "time_in_force": "gtc",
+    "type": "limit",
+    "updated_at": "2026-12-29T12:29:00.682141Z"
+  },
+  "receipt": {
+    "agent_id": "agt_zna7ki7l3zv3qkdmpknwrlwbke",
+    "body_hash": "3e8114a0f9f120c4942ac18880cf93044bb5a53fa97f9ed7b4ad52210a776a96",
+    "client_order_id": "mf1:nzzrie4t7ehot5of7oypcgwlqqiqvpnzjfvbeydp",
+    "commitment": "7f33852258f14e34cc84f60be4acf5aecd95447eee3620f16e899f0390272911",
+    "event_seq": 6422454,
+    "key_id": "receipt-398e9ec12bbe",
+    "log_origin": "predicted.gg/log",
+    "order_id": "ord_zsih7nbol2gzavmqpgvsdohwn4",
+    "seq": 1,
+    "server_time": "2026-12-29T12:29:00.682141Z",
+    "signature": "UA1Hqx8Dpp2lpKLk6dJ5jhW0XxRsBHxe9IMwmakDfy4bGzOI0lR0DQG51J3yhX8T/BiPKWG7xo9tlvcIZhtwAQ==",
+    "version": 1
+  }
+}
